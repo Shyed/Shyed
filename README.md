@@ -8,11 +8,11 @@ I spent six years in a law office tracking case files and deadlines. I build too
 
 ## Projects to try
 
-### [ABET Assessment Portal](https://github.com/Shyed/Shyed/tree/main/projects/abet-portal)
+### [ABET Assessment Portal](https://github.com/Shyed/abet-assessment-portal)
 
 My current Penn State team capstone. I connected React and TypeScript dashboards to Django APIs, built the faculty roster and evidence review screens, and added scheduling and assignment tests for coordinators.
 
-[Watch the 96-second guided demo](https://shyed.github.io/sheila-portfolio/abet.html) · [See my contributions](https://github.com/Shyed/Shyed/tree/main/projects/abet-portal)
+[Watch the 96-second guided demo](https://shyed.github.io/sheila-portfolio/abet.html) · [See my contributions](https://github.com/Shyed/Shyed/tree/main/projects/abet-portal) · [Browse the code](https://github.com/Shyed/abet-assessment-portal)
 
 ### [Job Tracker](https://github.com/Shyed/job-tracker)
 
